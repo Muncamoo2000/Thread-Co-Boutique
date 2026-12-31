@@ -1,0 +1,17 @@
+
+namespace BoutiqueAPI.Models;
+
+public class OrderDetail
+{
+    public int OrderDetailID { get; set; }
+
+    public int OrderID { get; set; }
+
+    public int ProductID { get; set; }
+
+    public string Size { get; set; } = string.Empty;
+
+    public int Quantity { get; set; }
+
+    public decimal UnitPrice { get; set; }
+}
