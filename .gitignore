@@ -1,0 +1,14 @@
+# Local development settings
+**/appsettings.Development.json
+
+# .NET build files
+**/bin/
+**/obj/
+.vs/
+
+# Visual Studio user files
+*.user
+*.suo
+
+# Temporary files
+*.log
