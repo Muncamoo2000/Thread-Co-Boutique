@@ -1,0 +1,1 @@
+SELECT 'THREAD & CO. Boutique SQL is ready!' AS Status;
